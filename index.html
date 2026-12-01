@@ -1,0 +1,2481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SS AUTO CARE | Heavy Tipper Body Fabrication, Hydraulics &amp; Painting — Salem</title>
+  <meta name="description" content="SS AUTO CARE (www.ssautocare.in) at 36 Gorikadu, Ravaneshwarar Nagar, Pallapatty, Salem 636009 specializes in Body Fabrication &amp; Chassis Reinforcement, Hydraulic &amp; Tipping System Works, Painting and Tinkering Works, and Electric Works for Eicher, Tata, Mahindra, and Ashok Leyland tippers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================================
+       DESIGN TOKENS — High-Contrast Black, Charcoal & Crisp White
+       BRAND LOGO RULE: Green (#16A34A) is strictly limited to the
+       SS AUTO CARE logo. All other UI accents are Black & White.
+    ============================================================ */
+    :root {
+      --bg-dark:        #0b0d10;
+      --bg-charcoal:    #12151b;
+      --bg-panel:       #181c24;
+      --bg-panel-hover: #212631;
+      --surface-white:  #ffffff;
+      --surface-light:  #f4f5f7;
+      --surface-muted:  #e5e7eb;
+
+      --text-light:     #ffffff;
+      --text-muted:     #9ca3af;
+      --text-dark:      #0b0d10;
+      --text-dark-sub:  #4b5563;
+
+      --border-dark:    #262b36;
+      --border-light:   #d1d5db;
+
+      /* GREEN STRICTLY FOR BRAND LOGO ONLY */
+      --logo-green:     #16A34A;
+
+      --font-display:   'Barlow Condensed', system-ui, -apple-system, sans-serif;
+      --font-body:      'Inter', system-ui, -apple-system, sans-serif;
+
+      --radius-sm:      6px;
+      --radius-md:      10px;
+      --radius-lg:      14px;
+      --shadow-card:    0 12px 32px rgba(0, 0, 0, 0.3);
+      --transition:     0.22s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-dark {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+    }
+
+    .section-charcoal {
+      background-color: var(--bg-charcoal);
+      color: var(--text-light);
+    }
+
+    .section-white {
+      background-color: var(--surface-white);
+      color: var(--text-dark);
+    }
+
+    .section-light {
+      background-color: var(--surface-light);
+      color: var(--text-dark);
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-dark .section-eyebrow,
+    .section-charcoal .section-eyebrow {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--surface-white);
+      border: 1px solid var(--border-dark);
+    }
+
+    .section-white .section-eyebrow,
+    .section-light .section-eyebrow {
+      background: var(--bg-dark);
+      color: var(--surface-white);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      max-width: 700px;
+    }
+
+    .section-dark .section-subtitle,
+    .section-charcoal .section-subtitle {
+      color: var(--text-muted);
+    }
+
+    .section-white .section-subtitle,
+    .section-light .section-subtitle {
+      color: var(--text-dark-sub);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      border: 2px solid transparent;
+      transition: var(--transition);
+    }
+
+    .btn-white {
+      background-color: var(--surface-white);
+      color: var(--bg-dark);
+      border-color: var(--surface-white);
+    }
+
+    .btn-white:hover {
+      background-color: var(--surface-muted);
+      border-color: var(--surface-muted);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background-color: transparent;
+      color: var(--surface-white);
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+
+    .btn-outline-white:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-color: var(--surface-white);
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background-color: var(--bg-dark);
+      color: var(--surface-white);
+      border-color: var(--bg-dark);
+    }
+
+    .btn-dark:hover {
+      background-color: #212631;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--bg-dark);
+      border-color: var(--bg-dark);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--bg-dark);
+      color: var(--surface-white);
+    }
+
+    /* ============================================================
+       1. HEADER & NAVIGATION
+    ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(11, 13, 16, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 16px;
+    }
+
+    /* Brand Logo — Black & White paired with GREEN (#16A34A) ONLY */
+    .brand-logo {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-logo-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: #000000;
+      border: 1.5px solid #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-mark svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .brand-text {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .brand-text .logo-ss {
+      color: #ffffff;
+    }
+
+    .brand-text .logo-divider {
+      color: var(--logo-green);
+      margin: 0 5px;
+    }
+
+    .brand-text .logo-autocare {
+      color: var(--logo-green);
+    }
+
+    .brand-domain {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.09em;
+      text-transform: lowercase;
+      padding-left: 50px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--surface-white);
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-cta {
+      padding: 10px 18px;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      color: var(--surface-white);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      background-color: var(--bg-charcoal);
+      border-top: 1px solid var(--border-dark);
+      padding: 16px 20px 22px;
+    }
+
+    .mobile-nav-drawer.open {
+      display: block;
+    }
+
+    .mobile-nav-drawer a {
+      display: block;
+      padding: 12px 10px;
+      font-weight: 600;
+      color: var(--text-light);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .mobile-nav-drawer .btn {
+      width: 100%;
+      margin-top: 14px;
+    }
+
+    /* ============================================================
+       2. HERO SECTION
+    ============================================================ */
+    .hero {
+      background:
+        radial-gradient(circle at 82% 20%, rgba(255, 255, 255, 0.06), transparent 45%),
+        linear-gradient(180deg, #0b0d10 0%, #141820 100%);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 86px 0 78px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--surface-white);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 3.85rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: 0.015em;
+      text-transform: uppercase;
+      color: var(--surface-white);
+      margin-bottom: 18px;
+    }
+
+    .hero-subheadline {
+      font-size: 1.05rem;
+      color: #d1d5db;
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+
+    .hero-brands-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .hero-brands-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-right: 4px;
+    }
+
+    .brand-chip {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      color: var(--surface-white);
+      letter-spacing: 0.04em;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-panel {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .hero-panel-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .hero-panel-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background-color: var(--surface-white);
+      color: var(--bg-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-spec-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .hero-spec-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background-color: var(--bg-charcoal);
+      border: 1px solid var(--border-dark);
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+    }
+
+    .spec-num {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--surface-white);
+      min-width: 26px;
+      line-height: 1.1;
+    }
+
+    .spec-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--surface-white);
+    }
+
+    .spec-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .hero-panel-footer {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-dark);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* ============================================================
+       3. TIPPER WORKS SHOWCASE — PHOTOS SLIDESHOW ONLY
+    ============================================================ */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 28px 0 24px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-tab {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .filter-tab:hover {
+      border-color: rgba(255, 255, 255, 0.5);
+      color: var(--surface-white);
+    }
+
+    .filter-tab.active {
+      background-color: var(--surface-white);
+      border-color: var(--surface-white);
+      color: var(--bg-dark);
+      font-weight: 700;
+    }
+
+    .slideshow-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .autoplay-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      color: var(--surface-white);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .autoplay-btn:hover {
+      border-color: var(--surface-white);
+    }
+
+    .autoplay-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #6b7280;
+    }
+
+    .autoplay-btn.playing .autoplay-dot {
+      background-color: var(--surface-white);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+    }
+
+    .arrow-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      color: var(--surface-white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      transition: var(--transition);
+    }
+
+    .arrow-btn:hover {
+      background-color: var(--surface-white);
+      color: var(--bg-dark);
+      border-color: var(--surface-white);
+    }
+
+    .carousel-shell {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .carousel-stage {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      min-height: 440px;
+    }
+
+    .stage-media {
+      position: relative;
+      background-color: #06080b;
+      min-height: 360px;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .stage-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.35s ease;
+    }
+
+    .stage-media:hover img {
+      transform: scale(1.03);
+    }
+
+    .stage-badges {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .stage-brand-tag {
+      background-color: var(--surface-white);
+      color: var(--bg-dark);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .stage-counter-pill {
+      background-color: rgba(11, 13, 16, 0.88);
+      color: var(--surface-white);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .stage-file-pill {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background-color: rgba(11, 13, 16, 0.88);
+      color: #d1d5db;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      pointer-events: none;
+    }
+
+    .stage-zoom-pill {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      background-color: rgba(11, 13, 16, 0.88);
+      color: var(--surface-white);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      pointer-events: none;
+    }
+
+    .stage-fallback {
+      position: absolute;
+      inset: 0;
+      background-color: #0e1116;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      gap: 10px;
+    }
+
+    .fallback-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: var(--surface-white);
+      border: 1px solid var(--border-dark);
+    }
+
+    .fallback-path {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      color: #d1d5db;
+      background: #06080b;
+      border: 1px solid var(--border-dark);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+    }
+
+    .stage-info {
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 1px solid var(--border-dark);
+    }
+
+    .stage-cat-label {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .stage-title {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--surface-white);
+      margin-bottom: 12px;
+    }
+
+    .stage-desc {
+      font-size: 0.94rem;
+      color: #d1d5db;
+      line-height: 1.65;
+      margin-bottom: 22px;
+    }
+
+    .stage-meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .stage-meta-box {
+      background-color: var(--bg-charcoal);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .stage-meta-key {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .stage-meta-val {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--surface-white);
+      margin-top: 2px;
+    }
+
+    .stage-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .carousel-nav-footer {
+      background-color: var(--bg-charcoal);
+      border-top: 1px solid var(--border-dark);
+      padding: 18px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .carousel-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .carousel-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      border: none;
+      background-color: #4b5563;
+      transition: var(--transition);
+    }
+
+    .carousel-dot.active {
+      width: 28px;
+      background-color: var(--surface-white);
+    }
+
+    .carousel-thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .thumb-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px;
+      background-color: var(--bg-panel);
+      border: 1.5px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      text-align: left;
+      color: var(--text-light);
+      transition: var(--transition);
+    }
+
+    .thumb-card:hover {
+      border-color: #6b7280;
+    }
+
+    .thumb-card.active {
+      border-color: var(--surface-white);
+      background-color: var(--bg-panel-hover);
+    }
+
+    .thumb-img-wrap {
+      width: 64px;
+      height: 46px;
+      border-radius: 4px;
+      overflow: hidden;
+      background-color: #06080b;
+      flex-shrink: 0;
+    }
+
+    .thumb-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .thumb-text {
+      min-width: 0;
+    }
+
+    .thumb-brand {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+
+    .thumb-title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--surface-white);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* ============================================================
+       4. SERVICES OFFERED (EXACT 4 CORE CARDS)
+    ============================================================ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 40px;
+    }
+
+    .service-card {
+      background-color: var(--surface-white);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 30px 28px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card:hover {
+      border-color: var(--bg-dark);
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(11, 13, 16, 0.08);
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .service-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-dark);
+      color: var(--surface-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .service-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.8;
+    }
+
+    .service-index {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #d1d5db;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--text-dark-sub);
+      margin-bottom: 18px;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .service-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background-color: var(--surface-light);
+      border: 1px solid var(--border-light);
+      color: var(--text-dark);
+    }
+
+    /* ============================================================
+       5. BRANDS SECTION
+    ============================================================ */
+    .brands-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 38px;
+    }
+
+    .brand-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
+      transition: var(--transition);
+    }
+
+    .brand-card:hover {
+      border-color: var(--surface-white);
+      transform: translateY(-4px);
+    }
+
+    .brand-card-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 4px;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .brand-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--surface-white);
+      margin-bottom: 8px;
+    }
+
+    .brand-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* ============================================================
+       6. CONTACT & SERVICE INQUIRY
+    ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 30px;
+      margin-top: 40px;
+      align-items: start;
+    }
+
+    .contact-form-card,
+    .contact-details-card {
+      background-color: var(--surface-white);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 30px;
+    }
+
+    .card-heading {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .card-sub {
+      font-size: 0.88rem;
+      color: var(--text-dark-sub);
+      margin-bottom: 22px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      background-color: var(--surface-white);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--bg-dark);
+    }
+
+    .form-error {
+      display: none;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      background-color: var(--surface-light);
+      border-left: 3px solid var(--bg-dark);
+      padding: 4px 8px;
+      border-radius: 3px;
+    }
+
+    .form-error.visible {
+      display: block;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      margin-top: 8px;
+      padding: 14px;
+    }
+
+    .form-confirmation {
+      display: none;
+      background-color: var(--surface-light);
+      border: 1.5px solid var(--bg-dark);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      text-align: center;
+    }
+
+    .form-confirmation.visible {
+      display: block;
+    }
+
+    .form-confirmation h4 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .form-confirmation p {
+      font-size: 0.9rem;
+      color: var(--text-dark-sub);
+      margin-bottom: 18px;
+    }
+
+    .confirm-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .detail-list {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .detail-row {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--surface-muted);
+    }
+
+    .detail-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .detail-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dark-sub);
+    }
+
+    .detail-value {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .detail-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .detail-chip-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      background-color: var(--bg-dark);
+      color: var(--surface-white);
+      transition: var(--transition);
+    }
+
+    .detail-chip-link:hover {
+      background-color: #212631;
+    }
+
+    .detail-chip-link.outline {
+      background-color: transparent;
+      color: var(--bg-dark);
+      border: 1.5px solid var(--bg-dark);
+    }
+
+    .detail-chip-link.outline:hover {
+      background-color: var(--surface-light);
+    }
+
+    .map-box {
+      background-color: var(--bg-dark);
+      color: var(--surface-white);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .map-box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .map-box h4 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .map-box p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* ============================================================
+       7. FOOTER
+    ============================================================ */
+    .site-footer {
+      background-color: #07090b;
+      color: var(--text-light);
+      border-top: 1px solid var(--border-dark);
+      padding: 58px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.8fr 0.9fr 1.15fr;
+      gap: 28px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .footer-about {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 14px;
+      max-width: 320px;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--surface-white);
+      margin-bottom: 14px;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .footer-list a:hover {
+      color: var(--surface-white);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ============================================================
+       LIGHTBOX MODAL
+    ============================================================ */
+    .lightbox-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background-color: rgba(7, 9, 12, 0.92);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox-overlay.open {
+      display: flex;
+    }
+
+    .lightbox-dialog {
+      max-width: 960px;
+      width: 100%;
+      background-color: var(--bg-charcoal);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .lightbox-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--border-dark);
+      background-color: var(--bg-dark);
+    }
+
+    .lightbox-meta {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--surface-white);
+    }
+
+    .lightbox-close {
+      background: transparent;
+      border: 1px solid var(--border-dark);
+      color: var(--surface-white);
+      border-radius: var(--radius-sm);
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .lightbox-close:hover {
+      background: var(--surface-white);
+      color: var(--bg-dark);
+    }
+
+    .lightbox-media {
+      background-color: #050608;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 70vh;
+    }
+
+    .lightbox-media img {
+      max-height: 70vh;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      padding: 14px 18px;
+      border-top: 1px solid var(--border-dark);
+      font-size: 0.88rem;
+      color: #d1d5db;
+    }
+
+    /* ============================================================
+       RESPONSIVE BREAKPOINTS
+    ============================================================ */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .carousel-stage,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stage-info {
+        border-left: none;
+        border-top: 1px solid var(--border-dark);
+      }
+
+      .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-menu,
+      .header-cta {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .carousel-thumbs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .section,
+      .hero {
+        padding: 60px 0;
+      }
+
+      .stage-media {
+        min-height: 240px;
+      }
+
+      .stage-info {
+        padding: 24px 20px;
+      }
+
+      .form-grid,
+      .brands-grid,
+      .footer-grid,
+      .carousel-thumbs {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-domain {
+        padding-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       1. HEADER & NAVIGATION
+  ============================================================ -->
+  <header class="site-header" id="top">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Brand Logo: Black & White with GREEN (#16A34A) strictly inside logo -->
+        <a href="#home" class="brand-logo" aria-label="SS AUTO CARE — www.ssautocare.in">
+          <div class="brand-logo-row">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 15V9h10l3 3h4v3h-2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M6 12L14 6v6H6z" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="7" cy="17" r="2" fill="#16A34A"/>
+                <circle cx="17" cy="17" r="2" fill="#ffffff"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="logo-ss">SS</span>
+              <span class="logo-divider">|</span>
+              <span class="logo-autocare">AUTO CARE</span>
+            </span>
+          </div>
+          <span class="brand-domain">www.ssautocare.in</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-menu">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#tipper-works">Tipper Works (Photos)</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#brands">Brands</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:8838103141" class="btn btn-white header-cta">
+            Book Service / Call Now
+          </a>
+          <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#tipper-works" class="mobile-nav-link">Tipper Works (Photos)</a>
+      <a href="#services" class="mobile-nav-link">Services</a>
+      <a href="#brands" class="mobile-nav-link">Brands</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <a href="tel:8838103141" class="btn btn-white">Book Service / Call 8838103141</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         2. HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-kicker">Pallapatty, Salem &bull; Heavy Tipper Specialists</span>
+            <h1>Heavy Tipper Body Fabrication, Hydraulics &amp; Painting With Fast Turnaround</h1>
+            <p class="hero-subheadline">
+              Inspect real workshop tipper work photos directly on our site before booking your bay slot. Built for tipper owners, fleet managers, and drivers seeking reliable workmanship and minimal yard downtime.
+            </p>
+
+            <div class="hero-brands-line" aria-label="Supported Tipper Brands">
+              <span class="hero-brands-label">Supported Tipper Brands:</span>
+              <span class="brand-chip">Eicher</span>
+              <span class="brand-chip">Tata</span>
+              <span class="brand-chip">Mahindra</span>
+              <span class="brand-chip">Ashok Leyland</span>
+            </div>
+
+            <div class="hero-ctas">
+              <a href="#tipper-works" class="btn btn-white">Explore Tipper Works</a>
+              <a href="tel:8838103141" class="btn btn-outline-white">Call 8838103141</a>
+              <a href="https://wa.me/918838103141?text=Hello%20SS%20AUTO%20CARE%2C%20I%20would%20like%20to%20book%20a%20tipper%20service." target="_blank" rel="noopener noreferrer" class="btn btn-outline-white">WhatsApp</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Workshop Core Bays">
+            <div class="hero-panel-header">
+              <span class="hero-panel-title">Workshop Core Bays</span>
+              <span class="hero-panel-badge">Salem 636009</span>
+            </div>
+            <div class="hero-spec-list">
+              <div class="hero-spec-item">
+                <span class="spec-num">01</span>
+                <div>
+                  <div class="spec-title">Body Fabrication &amp; Chassis Reinforcement</div>
+                  <div class="spec-desc">Heavy MS dump bodies, side-wall stiffeners, subframe alignment &amp; structural welding.</div>
+                </div>
+              </div>
+              <div class="hero-spec-item">
+                <span class="spec-num">02</span>
+                <div>
+                  <div class="spec-title">Hydraulic &amp; Tipping System Works</div>
+                  <div class="spec-desc">Telescopic cylinders, seals, PTO pumps, control valves &amp; high-pressure hoses.</div>
+                </div>
+              </div>
+              <div class="hero-spec-item">
+                <span class="spec-num">03</span>
+                <div>
+                  <div class="spec-title">Painting and Tinkering Works</div>
+                  <div class="spec-desc">Cabin dent tinkering, rust treatment, epoxy primer &amp; industrial enamel finishing.</div>
+                </div>
+              </div>
+              <div class="hero-spec-item">
+                <span class="spec-num">04</span>
+                <div>
+                  <div class="spec-title">Electric Works (Lighting and Extra Works)</div>
+                  <div class="spec-desc">Tipper body harness routing, LED work lamps, beacons, switches &amp; horn wiring.</div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-panel-footer">
+              <span>36 Gorikadu, Pallapatty, Salem</span>
+              <span>Mon–Sat: 8:00 AM – 7:30 PM</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. TIPPER WORKS SHOWCASE — PHOTOS SLIDESHOW
+    ============================================================ -->
+    <section class="section section-charcoal" id="tipper-works">
+      <div class="container">
+        <span class="section-eyebrow">Photo Inspection Gallery</span>
+        <h2 class="section-title">Tipper Works Showcase &mdash; Photos</h2>
+        <p class="section-subtitle">
+          Review actual tipper body fabrication, hydraulic tipping system checks, and painting &amp; tinkering projects completed at our Salem workshop. Click any photo to inspect full-size details.
+        </p>
+
+        <!-- Category Filters & Playback Controls -->
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Tipper work photo categories">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="hydraulic" role="tab" aria-selected="false">Hydraulic &amp; Tipping System</button>
+            <button type="button" class="filter-tab" data-filter="body" role="tab" aria-selected="false">Body Fabrication &amp; Chassis</button>
+            <button type="button" class="filter-tab" data-filter="painting" role="tab" aria-selected="false">Painting and Tinkering Works</button>
+          </div>
+
+          <div class="slideshow-controls">
+            <button type="button" class="autoplay-btn playing" id="autoplay-toggle" aria-pressed="true">
+              <span class="autoplay-dot" aria-hidden="true"></span>
+              <span id="autoplay-label">Pause Slideshow</span>
+            </button>
+            <button type="button" class="arrow-btn" id="slide-prev" aria-label="Previous tipper photo">&lsaquo;</button>
+            <button type="button" class="arrow-btn" id="slide-next" aria-label="Next tipper photo">&rsaquo;</button>
+          </div>
+        </div>
+
+        <!-- Interactive Photo Slideshow Stage -->
+        <div class="carousel-shell">
+          <div class="carousel-stage">
+            <div class="stage-media" id="stage-media" role="button" tabindex="0" aria-label="Enlarge active tipper work photo"></div>
+
+            <div class="stage-info">
+              <div>
+                <span class="stage-cat-label" id="stage-cat-label">Category</span>
+                <h3 class="stage-title" id="stage-title">Tipper Work Title</h3>
+                <p class="stage-desc" id="stage-desc">Description</p>
+
+                <div class="stage-meta-grid">
+                  <div class="stage-meta-box">
+                    <div class="stage-meta-key">Tipper Brand</div>
+                    <div class="stage-meta-val" id="stage-brand">Brand</div>
+                  </div>
+                  <div class="stage-meta-box">
+                    <div class="stage-meta-key">Photo File</div>
+                    <div class="stage-meta-val" id="stage-file">26598.jpg</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-actions">
+                <button type="button" class="btn btn-white" id="stage-enlarge-btn">Enlarge Photo</button>
+                <a href="#contact" class="btn btn-outline-white">Request Similar Work</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide Dots & Clickable Thumbnails -->
+          <div class="carousel-nav-footer">
+            <div class="carousel-dots" id="carousel-dots" aria-label="Slide indicators"></div>
+            <div class="carousel-thumbs" id="carousel-thumbs" aria-label="Tipper work thumbnails"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. SERVICES OFFERED (EXACT 4 CORE SERVICES ONLY)
+    ============================================================ -->
+    <section class="section section-white" id="services">
+      <div class="container">
+        <span class="section-eyebrow">What We Do</span>
+        <h2 class="section-title">Specialized Heavy Tipper Services</h2>
+        <p class="section-subtitle">
+          Focused industrial bays dedicated specifically to heavy tipper body fabrication, hydraulic tipping systems, cabin painting &amp; tinkering, and commercial electrical works.
+        </p>
+
+        <div class="services-grid">
+          <!-- Card 1: Body Fabrication & Chassis Reinforcement -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M3 16h14l4-7H7l-4 7zM4 20h16M7 16v4M17 16v4"/></svg>
+                </div>
+                <span class="service-index">01</span>
+              </div>
+              <h3>Body Fabrication &amp; Chassis Reinforcement</h3>
+              <p>
+                Custom heavy-gauge MS dump body construction, floor plate &amp; side-wall channel reinforcement, tailgate lock fabrication, rear hinge pin rebushing, and chassis subframe alignment.
+              </p>
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Dump Body Steelwork</span>
+              <span class="service-tag">Heavy Welding</span>
+              <span class="service-tag">Chassis Subframe</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Hydraulic & Tipping System Works -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2v14M8 6l4-4 4 4M5 20h14M7 16h10v4H7z"/></svg>
+                </div>
+                <span class="service-index">02</span>
+              </div>
+              <h3>Hydraulic &amp; Tipping System Works</h3>
+              <p>
+                Complete hydraulic ram sealing, multi-stage telescopic cylinder rebuilding, tipping pump &amp; control valve calibration, high-pressure hose replacement, and pressure holding checks.
+              </p>
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Telescopic Cylinders</span>
+              <span class="service-tag">Tipping Valves</span>
+              <span class="service-tag">Hydraulic Oil Lines</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Painting and Tinkering Works -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M19 11l-8-8-6 6 8 8 6-6zM14 4l6 6M3 21h6"/></svg>
+                </div>
+                <span class="service-index">03</span>
+              </div>
+              <h3>Painting and Tinkering Works</h3>
+              <p>
+                Commercial tipper cabin sheet-metal dent removal, panel tinkering, rust scraping, anti-corrosive epoxy primer coats, and full high-gloss fleet spray painting.
+              </p>
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Cabin Tinkering</span>
+              <span class="service-tag">Anti-Rust Primer</span>
+              <span class="service-tag">Fleet Spray Finish</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Electric Works (Lighting and Extra Works) -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+                </div>
+                <span class="service-index">04</span>
+              </div>
+              <h3>Electric Works (Lighting and Extra Works)</h3>
+              <p>
+                Heavy-duty wiring looms, LED tail &amp; reverse work lamps, tipper-body raise warning buzzers, revolving roof beacons, cabin switches, and extra electrical accessories.
+              </p>
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">LED Work Lighting</span>
+              <span class="service-tag">Warning Beacons</span>
+              <span class="service-tag">Wiring &amp; Extra Works</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. SUPPORTED COMMERCIAL TIPPER BRANDS
+    ============================================================ -->
+    <section class="section section-dark" id="brands">
+      <div class="container">
+        <span class="section-eyebrow">Fleet Compatibility</span>
+        <h2 class="section-title">Supported Tipper Brands</h2>
+        <p class="section-subtitle">
+          Dedicated fabrication templates, hydraulic fittings, paint colour matching, and electrical harnesses tailored for India's leading heavy commercial tipper platforms.
+        </p>
+
+        <div class="brands-grid">
+          <article class="brand-card">
+            <span class="brand-card-badge">Pro Series Tippers</span>
+            <h3>Eicher</h3>
+            <p>
+              Pro 6019T, Pro 6028T &amp; Pro 8035XM dump body fabrication, hydraulic cylinder works, cabin tinkering, and LED electrical work.
+            </p>
+          </article>
+
+          <article class="brand-card">
+            <span class="brand-card-badge">Signa &amp; Prima</span>
+            <h3>Tata</h3>
+            <p>
+              Signa 1923.K, 2823.K &amp; 3525.K box &amp; rock body welding, tipping ram sealing, subframe reinforcement, and fleet painting.
+            </p>
+          </article>
+
+          <article class="brand-card">
+            <span class="brand-card-badge">Blazo X Series</span>
+            <h3>Mahindra</h3>
+            <p>
+              Blazo X 28 &amp; Blazo X 35 tipper dump bed reinforcement, hoist valve repair, sheet-metal cabin tinkering, and work-light wiring.
+            </p>
+          </article>
+
+          <article class="brand-card">
+            <span class="brand-card-badge">AVTR &amp; U-Truck</span>
+            <h3>Ashok Leyland</h3>
+            <p>
+              AVTR 1920, 2820 &amp; 3525 heavy quarry tipper body builds, hydraulic leak sealing, hinge rebushing, and industrial enamel painting.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. CONTACT, LOCATION & SERVICE INQUIRY
+    ============================================================ -->
+    <section class="section section-light" id="contact">
+      <div class="container">
+        <span class="section-eyebrow">Book Your Workshop Slot</span>
+        <h2 class="section-title">Contact, Location &amp; Service Inquiry</h2>
+        <p class="section-subtitle">
+          Reach our Salem workshop directly by phone, email, or WhatsApp, or submit your tipper brand and work requirement below.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-form-card">
+            <h3 class="card-heading">Service Inquiry Form</h3>
+            <p class="card-sub">Fill in your tipper brand and work requirement for a quick callback from our workshop supervisor.</p>
+
+            <form id="service-inquiry-form" novalidate>
+              <div id="form-fields-wrap">
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="inq-name">Your Name *</label>
+                    <input type="text" id="inq-name" name="name" placeholder="Owner / Fleet Manager Name" required />
+                    <span class="form-error" id="err-name">Please enter your name.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inq-phone">Phone / WhatsApp *</label>
+                    <input type="tel" id="inq-phone" name="phone" placeholder="10-digit mobile number" required />
+                    <span class="form-error" id="err-phone">Please enter a valid 10-digit phone number.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inq-brand">Tipper Brand *</label>
+                    <select id="inq-brand" name="brand" required>
+                      <option value="">Select Brand</option>
+                      <option value="Eicher">Eicher</option>
+                      <option value="Tata">Tata</option>
+                      <option value="Mahindra">Mahindra</option>
+                      <option value="Ashok Leyland">Ashok Leyland</option>
+                    </select>
+                    <span class="form-error" id="err-brand">Please select a tipper brand.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inq-service">Service Needed *</label>
+                    <select id="inq-service" name="service" required>
+                      <option value="">Select Service</option>
+                      <option value="Body Fabrication & Chassis Reinforcement">Body Fabrication &amp; Chassis Reinforcement</option>
+                      <option value="Hydraulic & Tipping System Works">Hydraulic &amp; Tipping System Works</option>
+                      <option value="Painting and Tinkering Works">Painting and Tinkering Works</option>
+                      <option value="Electric Works (Lighting and Extra Works)">Electric Works (Lighting and Extra Works)</option>
+                    </select>
+                    <span class="form-error" id="err-service">Please select the required service.</span>
+                  </div>
+
+                  <div class="form-group full">
+                    <label for="inq-date">Preferred Date</label>
+                    <input type="date" id="inq-date" name="preferredDate" />
+                  </div>
+
+                  <div class="form-group full">
+                    <label for="inq-message">Work Details / Message</label>
+                    <textarea id="inq-message" name="message" rows="3" placeholder="Mention tipper model, body condition, hydraulic issue, or paint requirements..."></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-dark form-submit-btn">Submit Service Request</button>
+              </div>
+
+              <div class="form-confirmation" id="form-confirmation" role="status" aria-live="polite">
+                <h4>Service Request Recorded</h4>
+                <p id="confirm-summary">
+                  Thank you. Your tipper inquiry has been prepared for SS AUTO CARE (Salem). Call 8838103141 or send these details via WhatsApp.
+                </p>
+                <div class="confirm-actions">
+                  <a href="#" id="confirm-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-dark">Send via WhatsApp</a>
+                  <button type="button" id="confirm-reset-btn" class="btn btn-outline-dark">New Inquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-details-card">
+            <h3 class="card-heading">Workshop Contact Details</h3>
+            <p class="card-sub">Direct lines for heavy tipper yard entry and estimates.</p>
+
+            <div class="detail-list">
+              <div class="detail-row">
+                <span class="detail-label">Company</span>
+                <span class="detail-value">SS AUTO CARE</span>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Website</span>
+                <span class="detail-value">
+                  <a href="https://www.ssautocare.in" target="_blank" rel="noopener noreferrer">www.ssautocare.in</a>
+                </span>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Phone / WhatsApp</span>
+                <span class="detail-value">8838103141</span>
+                <div class="detail-actions">
+                  <a href="tel:8838103141" class="detail-chip-link">Call 8838103141</a>
+                  <a href="https://wa.me/918838103141?text=Hello%20SS%20AUTO%20CARE%2C%20I%20need%20tipper%20service%20information." target="_blank" rel="noopener noreferrer" class="detail-chip-link outline">Chat on WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Email</span>
+                <span class="detail-value">
+                  <a href="mailto:ssautocare23@gmail.com">ssautocare23@gmail.com</a>
+                </span>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Workshop Address</span>
+                <span class="detail-value">36 Gorikadu, Ravaneshwarar Nagar, Pallapatty, Salem 636009</span>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Operating Hours</span>
+                <span class="detail-value">Monday &ndash; Saturday: 8:00 AM &ndash; 7:30 PM</span>
+                <span style="font-size: 0.82rem; color: var(--text-dark-sub);">Sunday: Prior Appointment Only</span>
+              </div>
+            </div>
+
+            <div class="map-box">
+              <div class="map-box-head">
+                <div>
+                  <h4>Pallapatty, Salem 636009</h4>
+                  <p>Easy heavy-tipper access at 36 Gorikadu, Ravaneshwarar Nagar.</p>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=36+Gorikadu+Ravaneshwarar+Nagar+Pallapatty+Salem+636009" target="_blank" rel="noopener noreferrer" class="btn btn-white" style="padding: 9px 16px; font-size: 0.82rem;">
+                  Open Directions
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       7. FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <!-- Brand Logo in Footer: Black & White paired with GREEN (#16A34A) ONLY -->
+          <a href="#home" class="brand-logo" aria-label="SS AUTO CARE">
+            <div class="brand-logo-row">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 15V9h10l3 3h4v3h-2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M6 12L14 6v6H6z" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="7" cy="17" r="2" fill="#16A34A"/>
+                  <circle cx="17" cy="17" r="2" fill="#ffffff"/>
+                </svg>
+              </span>
+              <span class="brand-text">
+                <span class="logo-ss">SS</span>
+                <span class="logo-divider">|</span>
+                <span class="logo-autocare">AUTO CARE</span>
+              </span>
+            </div>
+            <span class="brand-domain">www.ssautocare.in</span>
+          </a>
+          <p class="footer-about">
+            Industrial workshop in Pallapatty, Salem dedicated to heavy tipper body fabrication, hydraulic tipping systems, painting &amp; tinkering, and commercial truck electrical works.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tipper-works">Tipper Works (Photos)</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#brands">Brands</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Supported Brands</h4>
+          <ul class="footer-list">
+            <li>Eicher Tippers</li>
+            <li>Tata Tippers</li>
+            <li>Mahindra Tippers</li>
+            <li>Ashok Leyland Tippers</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Workshop Contact</h4>
+          <ul class="footer-list">
+            <li>SS AUTO CARE</li>
+            <li><a href="https://www.ssautocare.in" target="_blank" rel="noopener noreferrer">www.ssautocare.in</a></li>
+            <li><a href="tel:8838103141">Phone: 8838103141</a></li>
+            <li><a href="mailto:ssautocare23@gmail.com">ssautocare23@gmail.com</a></li>
+            <li>36 Gorikadu, Ravaneshwarar Nagar, Pallapatty, Salem 636009</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> SS AUTO CARE (www.ssautocare.in). All rights reserved.</span>
+        <span>Heavy Tipper Body Fabrication, Hydraulics, Painting &amp; Electric Works &mdash; Salem</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX MODAL FOR PHOTO INSPECTION
+  ============================================================ -->
+  <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-labelledby="lightbox-meta">
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <span class="lightbox-meta" id="lightbox-meta">SS AUTO CARE — Tipper Work Photo</span>
+        <button type="button" class="lightbox-close" id="lightbox-close-btn">Close &times;</button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    /* ============================================================
+       TIPPER WORKS PHOTO DATA ARRAY (PHOTOS ONLY)
+    ============================================================ */
+    const TIPPER_WORKS_PHOTOS = [
+      {
+        id: 1,
+        fileName: "26598.jpg",
+        brand: "Ashok Leyland",
+        category: "hydraulic",
+        categoryLabel: "Hydraulic & Tipping System",
+        title: "Raised Black & Grey Commercial Tipper Body — Hydraulic Tipping Check",
+        description: "Ashok Leyland style tipper body work raised to full tipping angle for multi-stage telescopic hydraulic cylinder sealing inspection, pressure holding verification, and rear hinge alignment."
+      },
+      {
+        id: 2,
+        fileName: "26242.jpg",
+        brand: "Tata",
+        category: "body",
+        categoryLabel: "Body Fabrication & Chassis",
+        title: "Blue Fabricated Tipper Body & Raised Hydraulic Cylinder",
+        description: "Blue fabricated tipper body with raised hydraulic cylinder, reinforced side frame stiffeners, welded box ribs, and structural chassis subframe brackets."
+      },
+      {
+        id: 3,
+        fileName: "26104.jpg",
+        brand: "Eicher",
+        category: "body",
+        categoryLabel: "Body Fabrication & Chassis",
+        title: "White Cab Tipper — Newly Fabricated Body Raised on Hydraulic Ram",
+        description: "White cab tipper fitted with a newly fabricated light-colored tipper body raised on the hydraulic hoist ram for structural weld and tailgate hinge alignment checks."
+      },
+      {
+        id: 4,
+        fileName: "26099.jpg",
+        brand: "Mahindra",
+        category: "painting",
+        categoryLabel: "Painting and Tinkering Works",
+        title: "Multiple Commercial Vehicles & Raised Tipper Bodies Line-Up",
+        description: "Multiple commercial vehicles and raised tipper bodies lined up inside the Pallapatty workshop following sheet-metal tinkering, anti-rust epoxy priming, and final industrial enamel spray painting."
+      }
+    ];
+
+    function getImageCandidates(fileName) {
+      return [
+        `./media/${fileName}`,
+        `/media/${fileName}`,
+        `./assets/tipper/${fileName}`,
+        `/assets/tipper/${fileName}`
+      ];
+    }
+
+    /* ============================================================
+       SLIDESHOW STATE & RENDERING
+    ============================================================ */
+    let activeFilter = "all";
+    let filteredPhotos = [...TIPPER_WORKS_PHOTOS];
+    let currentSlideIdx = 0;
+    let isAutoPlaying = true;
+    let slideTimer = null;
+    const SLIDE_INTERVAL_MS = 4500;
+
+    const stageMediaEl = document.getElementById("stage-media");
+    const stageCatEl = document.getElementById("stage-cat-label");
+    const stageTitleEl = document.getElementById("stage-title");
+    const stageDescEl = document.getElementById("stage-desc");
+    const stageBrandEl = document.getElementById("stage-brand");
+    const stageFileEl = document.getElementById("stage-file");
+    const dotsContainer = document.getElementById("carousel-dots");
+    const thumbsContainer = document.getElementById("carousel-thumbs");
+    const autoplayBtn = document.getElementById("autoplay-toggle");
+    const autoplayLabel = document.getElementById("autoplay-label");
+
+    function resolveImageElement(imgEl, fileName, onAllFailed) {
+      const candidates = getImageCandidates(fileName);
+      let attempt = 0;
+      imgEl.src = candidates[attempt];
+
+      imgEl.addEventListener("error", function handleErr() {
+        attempt += 1;
+        if (attempt < candidates.length) {
+          imgEl.src = candidates[attempt];
+        } else {
+          imgEl.removeEventListener("error", handleErr);
+          if (typeof onAllFailed === "function") onAllFailed(candidates);
+        }
+      });
+    }
+
+    function renderStage() {
+      const item = filteredPhotos[currentSlideIdx];
+      if (!item) return;
+
+      stageCatEl.textContent = item.categoryLabel;
+      stageTitleEl.textContent = item.title;
+      stageDescEl.textContent = item.description;
+      stageBrandEl.textContent = item.brand;
+      stageFileEl.textContent = item.fileName;
+
+      stageMediaEl.innerHTML = "";
+
+      const img = document.createElement("img");
+      img.alt = `${item.title} (${item.brand} Tipper)`;
+      img.loading = "eager";
+
+      resolveImageElement(img, item.fileName, (triedPaths) => {
+        img.style.display = "none";
+        const fallback = document.createElement("div");
+        fallback.className = "stage-fallback";
+        fallback.innerHTML = `
+          <span class="fallback-pill">Photo File Not Found</span>
+          <strong style="color:#ffffff;">${item.title}</strong>
+          <div class="fallback-path">Tried: ${triedPaths.join(" | ")}</div>
+          <span style="font-size:0.78rem;color:#9ca3af;">Place <code>${item.fileName}</code> inside your <code>./media/</code> folder to display this photo.</span>
+        `;
+        stageMediaEl.appendChild(fallback);
+      });
+
+      const badges = document.createElement("div");
+      badges.className = "stage-badges";
+      badges.innerHTML = `
+        <span class="stage-brand-tag">${item.brand}</span>
+        <span class="stage-counter-pill">${currentSlideIdx + 1} / ${filteredPhotos.length}</span>
+      `;
+
+      const filePill = document.createElement("span");
+      filePill.className = "stage-file-pill";
+      filePill.textContent = `./media/${item.fileName}`;
+
+      const zoomPill = document.createElement("span");
+      zoomPill.className = "stage-zoom-pill";
+      zoomPill.textContent = "Click to Enlarge";
+
+      stageMediaEl.appendChild(img);
+      stageMediaEl.appendChild(badges);
+      stageMediaEl.appendChild(filePill);
+      stageMediaEl.appendChild(zoomPill);
+
+      renderDots();
+      renderThumbnails();
+    }
+
+    function renderDots() {
+      dotsContainer.innerHTML = "";
+      filteredPhotos.forEach((item, idx) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = `carousel-dot ${idx === currentSlideIdx ? "active" : ""}`;
+        dot.setAttribute("aria-label", `Show slide ${idx + 1}: ${item.title}`);
+        dot.addEventListener("click", () => {
+          currentSlideIdx = idx;
+          renderStage();
+          restartAutoPlayIfActive();
+        });
+        dotsContainer.appendChild(dot);
+      });
+    }
+
+    function renderThumbnails() {
+      thumbsContainer.innerHTML = "";
+      filteredPhotos.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `thumb-card ${idx === currentSlideIdx ? "active" : ""}`;
+        btn.setAttribute("aria-label", `Select ${item.brand} photo: ${item.title}`);
+
+        const thumbWrap = document.createElement("span");
+        thumbWrap.className = "thumb-img-wrap";
+
+        const thumbImg = document.createElement("img");
+        thumbImg.alt = `${item.brand} thumbnail`;
+        resolveImageElement(thumbImg, item.fileName, () => {
+          thumbImg.style.display = "none";
+          thumbWrap.style.background = "#181c24";
+        });
+        thumbWrap.appendChild(thumbImg);
+
+        const textWrap = document.createElement("span");
+        textWrap.className = "thumb-text";
+        textWrap.innerHTML = `
+          <span class="thumb-brand">${item.brand}</span>
+          <span class="thumb-title">${item.title}</span>
+        `;
+
+        btn.appendChild(thumbWrap);
+        btn.appendChild(textWrap);
+        btn.addEventListener("click", () => {
+          currentSlideIdx = idx;
+          renderStage();
+          restartAutoPlayIfActive();
+        });
+        thumbsContainer.appendChild(btn);
+      });
+    }
+
+    function nextSlide() {
+      currentSlideIdx = (currentSlideIdx + 1) % filteredPhotos.length;
+      renderStage();
+    }
+
+    function prevSlide() {
+      currentSlideIdx = (currentSlideIdx - 1 + filteredPhotos.length) % filteredPhotos.length;
+      renderStage();
+    }
+
+    function startAutoPlay() {
+      stopAutoPlay();
+      if (!isAutoPlaying || filteredPhotos.length <= 1) return;
+      slideTimer = setInterval(nextSlide, SLIDE_INTERVAL_MS);
+    }
+
+    function stopAutoPlay() {
+      if (slideTimer) { clearInterval(slideTimer); slideTimer = null; }
+    }
+
+    function restartAutoPlayIfActive() {
+      if (isAutoPlaying) startAutoPlay();
+    }
+
+    autoplayBtn.addEventListener("click", () => {
+      isAutoPlaying = !isAutoPlaying;
+      autoplayBtn.classList.toggle("playing", isAutoPlaying);
+      autoplayBtn.setAttribute("aria-pressed", String(isAutoPlaying));
+      autoplayLabel.textContent = isAutoPlaying ? "Pause Slideshow" : "Play Slideshow";
+      if (isAutoPlaying) startAutoPlay(); else stopAutoPlay();
+    });
+
+    document.getElementById("slide-next").addEventListener("click", () => {
+      nextSlide();
+      restartAutoPlayIfActive();
+    });
+
+    document.getElementById("slide-prev").addEventListener("click", () => {
+      prevSlide();
+      restartAutoPlayIfActive();
+    });
+
+    document.querySelectorAll(".filter-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".filter-tab").forEach(t => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+
+        activeFilter = tab.dataset.filter;
+        filteredPhotos = activeFilter === "all"
+          ? [...TIPPER_WORKS_PHOTOS]
+          : TIPPER_WORKS_PHOTOS.filter(p => p.category === activeFilter);
+        currentSlideIdx = 0;
+        renderStage();
+        restartAutoPlayIfActive();
+      });
+    });
+
+    /* ============================================================
+       LIGHTBOX MODAL LOGIC
+    ============================================================ */
+    const lightboxOverlay = document.getElementById("lightbox-overlay");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxMeta = document.getElementById("lightbox-meta");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+
+    function openLightbox() {
+      const item = filteredPhotos[currentSlideIdx];
+      if (!item) return;
+
+      const activeImg = stageMediaEl.querySelector("img");
+      lightboxImg.src = activeImg && activeImg.style.display !== "none"
+        ? (activeImg.currentSrc || activeImg.src)
+        : `./media/${item.fileName}`;
+      lightboxImg.alt = `${item.title} (${item.brand})`;
+      lightboxMeta.textContent = `${item.brand} Tipper — ${item.categoryLabel} (${item.fileName})`;
+      lightboxCaption.textContent = `${item.title}: ${item.description}`;
+
+      lightboxOverlay.classList.add("open");
+      document.body.style.overflow = "hidden";
+      stopAutoPlay();
+    }
+
+    function closeLightbox() {
+      lightboxOverlay.classList.remove("open");
+      document.body.style.overflow = "";
+      restartAutoPlayIfActive();
+    }
+
+    stageMediaEl.addEventListener("click", openLightbox);
+    stageMediaEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openLightbox();
+      }
+    });
+    document.getElementById("stage-enlarge-btn").addEventListener("click", openLightbox);
+    document.getElementById("lightbox-close-btn").addEventListener("click", closeLightbox);
+    lightboxOverlay.addEventListener("click", (e) => { if (e.target === lightboxOverlay) closeLightbox(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lightboxOverlay.classList.contains("open")) closeLightbox();
+    });
+
+    // Initialise photo slideshow
+    renderStage();
+    startAutoPlay();
+
+    /* ============================================================
+       MOBILE NAVIGATION DRAWER & ACTIVE NAV HIGHLIGHT
+    ============================================================ */
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileDrawer = document.getElementById("mobile-nav-drawer");
+
+    mobileMenuBtn.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("open");
+      mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const navLinks = document.querySelectorAll(".nav-menu a");
+    document.querySelectorAll("main section[id]").forEach(section => {
+      new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navLinks.forEach(link => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      }, { rootMargin: "-40% 0px -50% 0px" }).observe(section);
+    });
+
+    /* ============================================================
+       SERVICE INQUIRY FORM VALIDATION & CONFIRMATION
+    ============================================================ */
+    const inquiryForm = document.getElementById("service-inquiry-form");
+    const fieldsWrap = document.getElementById("form-fields-wrap");
+    const confirmationBox = document.getElementById("form-confirmation");
+    const confirmSummary = document.getElementById("confirm-summary");
+    const confirmWaLink = document.getElementById("confirm-wa-link");
+
+    inquiryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.querySelectorAll(".form-error").forEach(el => el.classList.remove("visible"));
+
+      const name = document.getElementById("inq-name").value.trim();
+      const phoneRaw = document.getElementById("inq-phone").value.trim();
+      const phoneDigits = phoneRaw.replace(/\D/g, "");
+      const brand = document.getElementById("inq-brand").value;
+      const service = document.getElementById("inq-service").value;
+      const date = document.getElementById("inq-date").value;
+      const msg = document.getElementById("inq-message").value.trim();
+
+      let valid = true;
+      if (!name) { document.getElementById("err-name").classList.add("visible"); valid = false; }
+      if (phoneDigits.length < 10) { document.getElementById("err-phone").classList.add("visible"); valid = false; }
+      if (!brand) { document.getElementById("err-brand").classList.add("visible"); valid = false; }
+      if (!service) { document.getElementById("err-service").classList.add("visible"); valid = false; }
+
+      if (!valid) return;
+
+      const waText = [
+        "Hello SS AUTO CARE,",
+        `Name: ${name}`,
+        `Phone: ${phoneRaw}`,
+        `Tipper Brand: ${brand}`,
+        `Service Needed: ${service}`,
+        date ? `Preferred Date: ${date}` : null,
+        msg ? `Details: ${msg}` : null
+      ].filter(Boolean).join("\n");
+
+      confirmSummary.textContent = `Thank you, ${name}. Your inquiry for ${brand} (${service}) is ready. Call 8838103141 or click below to send your details directly on WhatsApp.`;
+      confirmWaLink.href = `https://wa.me/918838103141?text=${encodeURIComponent(waText)}`;
+
+      fieldsWrap.style.display = "none";
+      confirmationBox.classList.add("visible");
+    });
+
+    document.getElementById("confirm-reset-btn").addEventListener("click", () => {
+      inquiryForm.reset();
+      confirmationBox.classList.remove("visible");
+      fieldsWrap.style.display = "block";
+    });
+
+    document.getElementById("footer-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
